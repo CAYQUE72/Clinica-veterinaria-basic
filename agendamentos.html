@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clínica Veterinária</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/main.js" defer></script>
+    <script src="../js/agendamentos.js" defer></script>
+</head>
+
+<body>
+
+    <div class="loader" id="loader">
+        <div class="spinner"></div>
+        <p2>Aguarde, carregando informações...</p2>
+    </div>
+
+    <header class="header">
+        <div class="header-conteudo">
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <img src="../assets/logo/logo.jpeg" alt="Logo" class="logo">
+                <h1>PetCare</h1>
+            </div>
+            <nav class="menu">
+                <a href="index.html">Início</a>
+                <a href="agendamentos.html" class="ativo">Agendamentos</a>
+            </nav>
+        </div>
+    </header>
+    <section class="form-section">
+        <h2>Agendar Atendimento</h2>
+
+        <form id="form-agendamento">
+
+            <input type="text" id="tutor" placeholder="Nome do Tutor" required>
+
+            <input type="text" id="animal" placeholder="Nome do Animal" required>
+
+            <select id="especie" required>
+                <option value="">Espécie</option>
+                <option value="Cachorro">Cachorro</option>
+                <option value="Gato">Gato</option>
+            </select>
+
+            <select id="sexo" required>
+                <option value="">Sexo do Pet</option>
+                <option value="Macho">Macho</option>
+                <option value="Fêmea">Fêmea</option>
+            </select>
+
+            <input type="number" id="idade" placeholder="Idade do Pet" required>
+
+            <input type="tel" id="telefone" placeholder="Telefone para contato" required>
+
+            <h3>Selecione os Serviços</h3>
+
+            <div class="servicos-checkbox">
+
+                <label>
+                    <input type="checkbox" value="60" data-nome="Consulta">
+                    Consulta - R$60
+                </label>
+
+                <label>
+                    <input type="checkbox" value="60" data-nome="Exames">
+                    Exames - R$60
+                </label>
+
+                <label>
+                    <input type="checkbox" value="200" data-nome="Cirurgia">
+                    Cirurgia - R$200
+                </label>
+
+                <label>
+                    <input type="checkbox" value="50" data-nome="Vacinação">
+                    Vacinação - R$50
+                </label>
+
+                <label>
+                    <input type="checkbox" value="80" data-nome="Emergência">
+                    Emergência - R$80
+                </label>
+
+                <label>
+                    <input type="checkbox" value="100" data-nome="Nutrição">
+                    Nutrição - R$100
+                </label>
+
+            </div>
+
+            <p id="totalValor">Total: R$ 0</p>
+
+            <input type="date" id="data" required>
+            <input type="time" id="hora" required>
+
+            <button type="submit" class="btn">Agendar</button>
+
+        </form>
+
+        <div id="mensagem"></div>
+    </section>
